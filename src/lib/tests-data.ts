@@ -1,9 +1,9 @@
 import depresyonTestiImg from "@/assets/DepresyonTesti.png";
-import iliskiTestiImg from "@/assets/İlişkiTesti.png";
-import kaygiTestiImg from "@/assets/KaygıTesti.png";
-import ozguvenTestiImg from "@/assets/ÖzgüvenTesti.png";
+import iliskiTestiImg from "@/assets/IliskiTesti.png";
+import kaygiTestiImg from "@/assets/KaygiTesti.png";
+import ozguvenTestiImg from "@/assets/OzguvenTesti.png";
 import stresTestiImg from "@/assets/StressTesti.png";
-import tukenmislikTestiImg from "@/assets/TükenmişlikTesti.png";
+import tukenmislikTestiImg from "@/assets/TukenmislikTesti.png";
 
 export type TestSlug =
   | "kaygi"

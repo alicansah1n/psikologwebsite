@@ -9,11 +9,11 @@ import {
 } from "lucide-react";
 
 import bireyselTerapiImg from "@/assets/BireyselTerapi.png";
-import ciftTerapisiImg from "@/assets/ÇiftTerapisi.png";
-import genclikDestegiImg from "@/assets/GençveYetişkinDesteği.png";
-import krizTravmaImg from "@/assets/KrizveTravmaDesteği.png";
-import onlineGorusmeImg from "@/assets/OnlineGörüşme.png";
-import stresTukenmislikImg from "@/assets/StresveTükenmişlik.png";
+import ciftTerapisiImg from "@/assets/CiftTerapisi.png";
+import genclikDestegiImg from "@/assets/GencveYetiskinDestegi.png";
+import krizTravmaImg from "@/assets/KrizveTravmaDestegi.png";
+import onlineGorusmeImg from "@/assets/OnlineGorusme.png";
+import stresTukenmislikImg from "@/assets/StresveTukenmislik.png";
 
 export type Service = {
   id: string;
